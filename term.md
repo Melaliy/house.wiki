@@ -1,83 +1,50 @@
-# 使用条款和隐私政策
+1. Terms of Service
+All regulations in the user agreement listed below (collectively referred to as the "agreement") are legally binding and apply to all applications of the team.
+1. Please read these terms of use carefully, which is a use agreement between you and the team. If you disagree with any terms in the agreement, please do not use, install, access or use the application, and please uninstall and delete all any files related to this software. When you decide to install, access or use the application, you indicate that you have read and understood the terms and conditions and accepted any terms mentioned in this article, including but not limited to our privacy policy.
+2. We may revise or revise some of the terms in the future. If we modify these terms, we will update the version of the application as mentioned above the notice of changes in the terms of use. If you continue to use this application, it means that you accept any changes to the application.
+3. The following regulations are expressly prohibited acts:
+4. (a) You may not use this application and all files in the program for sale, lease, lease, transfer, or other commercial purposes without the permission of the team. (B) Within the scope of the law, you may not modify, translate, adapt, merge, make imitations, disassemble or decompile any component of this application. (C) You may not build an application similar to this application or commercially competitive on the basis of this application. (D) Except as expressly stipulated, any part of any application of the team is not allowed to be copied, adapted, split, published, downloaded, displayed, posted or disseminated in any form or in any way. (E) It is prohibited to delete or destroy copyright notices or other proprietary signs. All future releases, updates, or any other component functions other than any application (including but not limited to application purchases, additional features, and application upgrades) unless otherwise specified in such additional terms All terms in this agreement shall be complied with, and all copyright and other proprietary rights notices on the content of the application must be retained on all file images.
+5. Changes in terms
+6. The team has the right to modify, suspend or terminate the application service or any part of the application at any time without notifying you. You agree that after the application is modified, suspended, or terminated, the team will not be liable to you or any third party.
+7. Ownership
+8. What the application provides to you is the right to use the application, not personal ownership. The team owns all rights and interests in this application except for the content, including all related intellectual property rights. This regulation applies to all applications under our banner. This agreement does not sell or transfer any rights of any application under the team. The team’s name, logo, and all application names and logos belong to the company and are not allowed to be used without the authorization of the company. The company has the final right to interpret this agreement. To
+2. User profile content
+1. Data type content
+2. (a) "Content" refers to text, graphics, patterns, images, software, photos, drawings, paintings, original works in any form, and information or other materials posted, generated, provided or otherwise provided through the App (B) "User content" refers to all content and information provided by the owner through the application. You must be solely responsible for your user information and bear all the risks associated with your user information, including its accuracy, completeness, correctness, and any risk of leaking your personal privacy or other third-party privacy. take responsibility. You hereby declare and guarantee that your user profile does not violate the user terms of use. The team has no obligation to back up user data for users, and all user data and files are backed up and saved by users themselves.
+3. Permission
+4. By uploading, transmitting, or otherwise using any application of your user information, you have automatically authorized, and you declare and warrant that you have the right to authorize. The team has all the licenses for the content you have authorized on a global scale, including granting subordinate license rights: copy, distribute, publicly display, make derivative works on the original basis, integrate into other works, or in other ways Display your user content on the APP. To
+3. Feedback
+We are very happy to receive your feedback, comments, and suggestions for improving the application. Once the feedback and suggestions you provide to us are adopted, we have all rights. Including free permanent usage rights worldwide.
+Four, user rights and responsibilities
+While using the application software, users are prohibited from using this application software to conduct any illegal or improper activities, including but not limited to the following behaviors:
+1. (1) Violation of the rights of any third party, including all copyrights, trademarks, patents, trade secrets, moral rights, privacy rights, publishing copyrights, or any other intellectual property and proprietary rights.
+2. (2) Infringement, commercial defamation, defamation, false information, or deliberate misleading
+3. (3) Harassment, abuse, threats, hurt, vulgar, obscene, offensive, or contains pornography, nudity, and other violent behaviors. Promote violence, racial discrimination, prejudice, hatred, harm to any individual or group, and other offensive behavior.
+4. (4) Any act that harms minors
+5. (5) Regardless of commercial or other forms, the production of unauthorized or authorized advertisements, promotional materials, spam, e-mail advertisements, harassment information, pyramid schemes, or any duplicate mail and spam in other forms.
+6. (6) Violation of laws, regulations and user agreements
+7. (7) Collect personal information of other users, including email or other data, without their permission
+8. (8) Violating or supporting any act that violates all applicable laws or practices and causes civil liability.
 
-欢迎您使用 本应用及相关服务！
-
-为了更好地为您提供服务，请您仔细阅读《使用条款和隐私政策》（以下简称“本协议”）。在您开始使用 软件及相关服务之前，请您务必认真阅读并充分理解本协议，特别是涉及免除或者限制责任的条款、权利许可和信息使用的条款、同意开通和使用特殊单项服务的条款、法律适用和争议解决条款等。如您未满18周岁，请您在法定监护人陪同下仔细阅读并充分理解本协议，并征得法定监护人的同意后下载本软件。
-
-若您使用软件及相关服务，则视为您已充分理解本协议并承诺作为本协议的一方当事人接受协议的约束。
-
-# 用户个人信息
-
-未经您本人允许，我们不会收集您的个人信息，下列情况除外：
-
-（1） 事先获得您的明确授权同意；
-
-（2） 您自行向第三方共享、转让、公开的；
-
-（3）与国家安全、国防安全、公共安全、公共卫生、公共利益直接相关的；
-
-（4） 根据适用的法律法规、法规程序的要求、强制性的行政司法要求所必须的情况下进行披露或提供，或与犯罪侦查、起诉、审判和判决执行等直接相关的；我们会依据所要求的个人信息类型和披露方式公开披露您的个人信息。在符合法律法规的前提下，当我们收到上述披露信息的请求时，我们会要求必须出具与之相应的法律文件，如传票或调查函。我们将对所有的请求都进行了审慎的审查，以确保其具备合法依据，且仅限于行政、司法部门因特定调查目的有合法权利获取的数据；
-
-# 用户行为规范
-
-1 用户行为要求
-
-您应当对您使用本产品及相关服务的行为负责，除非法律允许或者经我们事先书面许可，您使用软件及相关服务不得具有下列行为：
-
-1.1 使用未经我们授权或许可的任何插件、外挂、系统或第三方工具对软件及相关服务的正常运行进行干扰、破坏、修改或施加其他影响。
-
-1.2 利用或针对软件及相关服务进行任何危害计算机网络安全的行为，包括但不限于：
-
-（1）非法侵入他人网络、干扰他人网络正常功能、窃取网络数据等危害网络安全的活动；
-
-（2）提供专门用于从事侵入网络、干扰网络正常功能及防护措施、窃取网络数据等危害网络安全活动的程序、工具；
-
-（3）明知他人从事危害网络安全的活动的，为其提供技术支持、广告推广、支付结算等帮助
-
-（4）使用未经许可的数据或进入未经许可的服务器/账号；
-
-（5）未经允许进入公众计算机网络或者他人计算机系统并删除、修改、增加存储信息；
-
-（6）未经许可，企图探查、扫描、测试系统或网络的弱点或其它实施破坏网络安全的行为；
-
-（7）企图干涉、破坏系统或网站的正常运行，故意传播恶意程序或病毒以及其他破坏干扰正常网络信息服务的行为；
-
-（8）伪造TCP/IP数据包名称或部分名称。
-
-1.3 对软件进行反向工程、反向汇编、编译或者以其他方式尝试发现本软件的源代码。
-
-1.4 违反法律法规、本协议、我们的相关规则及侵犯他人合法权益的其他行为。
-
-在任何情况下，如果我们有理由认为您的任何行为违反或可能违反上述约定的，我们可独立进行判断并处理，且在任何时候有权在进行任何事先通知的情况下终止向用户提供服务，并追究相关责任。
-
-# 免责声明
-
-1 您理解并同意，软件及相关服务可能会受多种因素的影响或干扰，我们不保证(包括但不限于)：
-
-1.1 我们完全适合用户的使用要求；
-
-1.2 我们不受干扰，及时、安全、可靠或不出现错误；用户经由我们取得的任何软件、服务或其他材料符合用户的期望；
-
-1.3软件中任何错误都将能得到更正。
-
-2 对于涉嫌借款或其他涉财产的网络信息、账户密码、广告或推广等信息的，用户请谨慎对待并自行进行判断，基于前述原因您因此遭受的利润、商业信誉、资料损失或其他有形或无形损失，我们不承担任何直接、间接、附带、特别、衍生性或惩罚性的赔偿责任。
-
-3 用户理解并同意，在使用软件及相关服务过程中，可能遇到不可抗力等因素（不可抗力是指不能预见、不能克服并不能避免的客观事件），包括但不限于政府行为、自然灾害、网络原因、黑客攻击、战争或任何其它类似事件。出现不可抗力情况时，我们将努力在第一时间及时修复，但因不可抗力给用户造成了损失，用户同意我们不承担责任。
-
-4 我们依据本协议约定获得处理违法违规内容的权利，该权利不构成我们的义务或承诺，我们不能保证及时发现违法行为或进行相应处理。
-
-5 用户阅读、理解并同意：关于本协议服务，我们不提供任何种类的明示或暗示担保或条件，包括但不限于商业适售性、特定用途适用性等。您对本协议软件及相关服务的使用行为必须自行承担相应风险。
-
-6 用户阅读、理解并同意，本协议是在保障遵守国家法律法规、维护公序良俗，保护他人合法权益，我们在能力范围内尽最大的努力按照相关法律法规进行判断，但并不保证我们判断完全与司法机关、行政机关的判断一致，如因此产生的后果用户已经理解并同意自行承担。
-
-# 其他
-
-1 本协议的成立、生效、履行、解释及争议的解决均应适用中华人民共和国大陆地区法律。倘本协议之任何规定因与中华人民共和国大陆地区的法律抵触而无效，则这些条款将尽可能接近本协议原条文意旨重新解析，且本协议其它规定仍应具有完整的效力及效果。
-
-2 我们有权依据国家政策、技术条件、产品功能等变化需要而进行修改本协议，我们会将修改后的协议予以发布。前述内容一经正式发布，并以适当的方式送达用户（网站公布、系统通知等），即为本协议不可分割的组成部分，您应同样遵守。您对修改后的协议有异议的，请立即停止登录、使用软件及相关服务，若您登录或继续使用软件及相关服务，视为认可修改后的协议。
-
-4 本协议中的标题仅为方便及阅读而设，并不影响本协议中任何规定的含义或解释。
-
-5 您和我们均是独立的主体，在任何情况下本协议不构成我们对用户的任何形式的明示或暗示担保或条件，双方之间亦不构成代理、合伙、合营或雇佣关系。
-
-6 本协议的版权为我们所有，我们保留一切解释和修改的权利。
+5. Copyright
+Applications and content are protected by copyrights, trademarks and other laws in the United States and other countries. It is forbidden to delete, modify, obscure the registration or register any other copyrights, trademarks, service marks or other proprietary rights in the accompanying applications and content. Include user content from other users. While using this application, you must abide by and maintain the copyright notices, materials and prohibitions of all content in this application.
+Six, review rulings
+The team has the right to review and rule all user content. We have the right to delete or modify your user content without notifying you.
+7. Termination of the agreement
+1. Unless this agreement is automatically terminated early, it will take effect when you install this application, and it will be legally binding.
+2. The team firmly abides by the copyright law. This regulation: If any user content is found to infringe the copyrights of others, immediately prohibit or terminate the user's access to this application, and the team does not assume any legal responsibility.
+3. After the termination of this agreement, your right to use the application immediately terminates, and you should immediately delete all data related to this application. The team will not be responsible for any loss of your user content or any other issues. Even after the termination of this agreement, some terms in this agreement will remain valid
+8. Third-party website links and materials
+This application may contain links to third-party websites. We only show users these links in this application and are not legally responsible for the content, products, or services of these third-party websites. When you decide to use third-party links or link content, you must bear all risks and responsibilities yourself.
+9. Compensation
+For all losses caused by the following circumstances, you agree to compensate the team and guarantee the rights and interests of the team from any claims, disputes, litigation, liability, damages, losses, costs and expenses. Including but not limited to legal fees and attorney fees in any reasonable way.
+1. When accessing or using this application or content.
+2. Your user content
+3. You violate the user agreement or violate the law
+10. Disclaimer
+This application and its contents are provided as-is, without any form of guarantee. In the absence of other restrictions, we clearly indicate that this APP is not for any specific purpose. During the use of this App, we do not guarantee that this application can meet all your requirements during your use, or that it can be used continuously, safely, and without any error, etc. without any guarantee. We will not provide any warranty compensation for its quality, accuracy, authenticity, and the completeness and reliability of any content
+11. Other
+1. If any clause of this agreement is deemed invalid or unenforceable for any reason, other clauses in this agreement will not be affected in any way and still have legal effect. Invalid or unenforceable clauses will still have legal effect after being modified within the scope permitted by law.
+2. Using the app means accepting this user agreement and all its attachments.
+The team has the final right to interpret this agreement
+If you have any questions, you can contact us: picstick.org@hotmail.com
